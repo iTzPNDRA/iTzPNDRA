@@ -10,7 +10,7 @@ output      Branch, in den die Action snake.yml täglich snake-dark.svg und snak
 
 ## Wer entscheidet
 Der Inhaber entscheidet, welche Projekte und Angaben öffentlich werden. Stand 2026-12-16:
-nur öffentliche Repos (pinterest-mcp, Forks redamon und ARTEX), keine privaten Projekte nennen.
+nur pinterest-mcp und pin-assistant. Keine Forks, keine privaten Projekte nennen.
 
 ## Ablauf
 1. src/ oder CARDS in build.py ändern.

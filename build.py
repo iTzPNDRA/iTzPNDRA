@@ -25,7 +25,7 @@ def font_css() -> str:
     return "".join(rules)
 
 
-# Projektkarten: nur öffentliche Repos (Entscheidung des Inhabers, 2026-12-16).
+# Projektkarten: nur eigene, relevante Repos, keine Forks (Entscheidung des Inhabers, 2026-12-16).
 CARDS = [
     {
         "file": "card-pinterest-mcp.svg", "w": 1200,
@@ -35,16 +35,11 @@ CARDS = [
         "tags": ["MCP", "DOCKER", "GHCR IMAGE", "SELF-HOSTED"],
     },
     {
-        "file": "card-redamon.svg", "w": 590,
-        "kind": "FORK", "lang": "Python", "title": "redamon",
-        "desc": ["AI penetration testing framework:", "attack graph, Kali sandbox, approval gates."],
-        "tags": ["AI PENTEST", "MCP"],
-    },
-    {
-        "file": "card-artex.svg", "w": 590,
-        "kind": "FORK", "lang": "Go", "title": "ARTEX",
-        "desc": ["Autonomous AI pentest system,", "English translation of the upstream project."],
-        "tags": ["AI PENTEST", "AGPL-3.0"],
+        "file": "card-pin-assistant.svg", "w": 1200,
+        "kind": "OWN PROJECT", "lang": "HTML", "title": "pin-assistant",
+        "desc": ["Info and privacy page for Pin Assistant, the Pinterest app that",
+                 "connects an AI assistant to your own boards and pins."],
+        "tags": ["GITHUB PAGES", "PRIVACY POLICY", "PINTEREST"],
     },
 ]
 

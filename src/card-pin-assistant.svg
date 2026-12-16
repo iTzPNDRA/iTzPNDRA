@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="210" viewBox="0 0 1200 210" role="img" aria-labelledby="t d">
+<title id="t">pin-assistant</title><desc id="d">Info and privacy page for Pin Assistant, the Pinterest app that connects an AI assistant to your own boards and pins.</desc>
+<style>
+/*FONTS*/
+.mono{font-family:'Plex Mono',ui-monospace,Consolas,monospace}
+.disp{font-family:'Teko','Arial Narrow',sans-serif}
+.dim{fill:#8a806a}.soft{fill:#c9bfa8}.gold{fill:#e3b25a}
+.edge{transform-origin:left;animation:grow .9s ease .15s both}
+@keyframes grow{from{transform:scaleX(0)}}
+@media (prefers-reduced-motion:reduce){.edge{animation:none}}
+</style>
+<defs><clipPath id="k"><rect width="1200" height="210" rx="10"/></clipPath></defs>
+<rect width="1200" height="210" rx="10" fill="#12100c"/>
+<rect x=".5" y=".5" width="1199" height="209" rx="10" fill="none" stroke="#8a7a54" stroke-opacity=".5"/>
+<rect class="edge" clip-path="url(#k)" x="0" y="0" width="1200" height="3" fill="#e3b25a"/>
+<g fill="none" stroke="#e3b25a" stroke-width="1.5"><path d="M1166 18H1182V34"/><path d="M1182 176V192H1166"/></g>
+<text class="mono dim" x="32" y="40" font-size="12" letter-spacing="2">OWN PROJECT  <tspan class="gold">/</tspan>  HTML</text>
+<text class="disp gold" x="30" y="88" font-size="52" font-weight="500" letter-spacing="1">pin-assistant</text>
+<text class="mono gold" x="1168" y="88" font-size="13" letter-spacing="2" text-anchor="end">VIEW REPO -&gt;</text>
+<text class="mono soft" x="32" y="124" font-size="15">Info and privacy page for Pin Assistant, the Pinterest app that</text><text class="mono soft" x="32" y="148" font-size="15">connects an AI assistant to your own boards and pins.</text>
+<rect x="32" y="164" width="114" height="22" fill="none" stroke="#8a7a54" stroke-opacity=".7"/><text class="mono dim" x="42" y="180" font-size="12" letter-spacing="1">GITHUB PAGES</text><rect x="155.6" y="164" width="129" height="22" fill="none" stroke="#8a7a54" stroke-opacity=".7"/><text class="mono dim" x="165.6" y="180" font-size="12" letter-spacing="1">PRIVACY POLICY</text><rect x="294.79999999999995" y="164" width="90" height="22" fill="none" stroke="#8a7a54" stroke-opacity=".7"/><text class="mono dim" x="304.79999999999995" y="180" font-size="12" letter-spacing="1">PINTEREST</text>
+</svg>

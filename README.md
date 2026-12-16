@@ -10,14 +10,11 @@ Most of it runs self-hosted.
   <img src="assets/capabilities.svg" width="100%" alt="Capabilities: offensive, defensive, build, operate">
 </p>
 
-### Public work
+### Projects
 
 <a href="https://github.com/iTzPNDRA/pinterest-mcp"><img src="assets/card-pinterest-mcp.svg" width="100%" alt="pinterest-mcp – multi-user MCP server for the Pinterest API v5"></a>
 
-<p>
-  <a href="https://github.com/iTzPNDRA/redamon"><img src="assets/card-redamon.svg" width="49%" alt="redamon – AI penetration testing framework (fork)"></a>
-  <a href="https://github.com/iTzPNDRA/ARTEX"><img src="assets/card-artex.svg" width="49%" alt="ARTEX – autonomous AI pentest system (fork)"></a>
-</p>
+<a href="https://github.com/iTzPNDRA/pin-assistant"><img src="assets/card-pin-assistant.svg" width="100%" alt="pin-assistant – info and privacy page for the Pin Assistant Pinterest app"></a>
 
 ### Activity
 
