@@ -10,7 +10,8 @@ output      Branch, in den die Action snake.yml täglich snake-dark.svg und snak
 
 ## Wer entscheidet
 Der Inhaber entscheidet, welche Projekte und Angaben öffentlich werden. Stand 2026-12-16:
-nur pinterest-mcp und pin-assistant. Keine Forks, keine privaten Projekte nennen.
+nur pinterest-mcp. Keine Forks, keine privaten Projekte nennen. pin-assistant wird nach der
+Pinterest-Freigabe mit pinterest-mcp zusammengeführt und bekommt keine eigene Karte.
 
 ## Ablauf
 1. src/ oder CARDS in build.py ändern.

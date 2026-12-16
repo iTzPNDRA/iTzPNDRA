@@ -25,7 +25,8 @@ def font_css() -> str:
     return "".join(rules)
 
 
-# Projektkarten: nur eigene, relevante Repos, keine Forks (Entscheidung des Inhabers, 2026-12-16).
+# Projektkarten: nur pinterest-mcp (Entscheidung des Inhabers, 2026-12-16).
+# pin-assistant wird nach der Pinterest-Freigabe mit pinterest-mcp zusammengeführt.
 CARDS = [
     {
         "file": "card-pinterest-mcp.svg", "w": 1200,
@@ -33,13 +34,6 @@ CARDS = [
         "desc": ["Multi-user MCP server for the Pinterest API v5.",
                  "Self-hosted with Docker, every user brings their own Pinterest account."],
         "tags": ["MCP", "DOCKER", "GHCR IMAGE", "SELF-HOSTED"],
-    },
-    {
-        "file": "card-pin-assistant.svg", "w": 1200,
-        "kind": "OWN PROJECT", "lang": "HTML", "title": "pin-assistant",
-        "desc": ["Info and privacy page for Pin Assistant, the Pinterest app that",
-                 "connects an AI assistant to your own boards and pins."],
-        "tags": ["GITHUB PAGES", "PRIVACY POLICY", "PINTEREST"],
     },
 ]
 

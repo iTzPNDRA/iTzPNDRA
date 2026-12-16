@@ -10,11 +10,9 @@ Most of it runs self-hosted.
   <img src="assets/capabilities.svg" width="100%" alt="Capabilities: offensive, defensive, build, operate">
 </p>
 
-### Projects
+### Project
 
 <a href="https://github.com/iTzPNDRA/pinterest-mcp"><img src="assets/card-pinterest-mcp.svg" width="100%" alt="pinterest-mcp – multi-user MCP server for the Pinterest API v5"></a>
-
-<a href="https://github.com/iTzPNDRA/pin-assistant"><img src="assets/card-pin-assistant.svg" width="100%" alt="pin-assistant – info and privacy page for the Pin Assistant Pinterest app"></a>
 
 ### Activity
 
