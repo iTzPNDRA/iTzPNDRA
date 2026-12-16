@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="t d">
+<title id="t">Capabilities</title>
+<desc id="d">Offensive: pentest lab and automation, AI-assisted pentesting, recon and OSINT. Defensive: email security, phishing awareness, server hardening. Build: Python, TypeScript, C#, PowerShell, MCP servers and LLM agents. Operate: Linux, Docker, nginx, Microsoft 365, Active Directory.</desc>
+<style>
+/*FONTS*/
+.mono{font-family:'Plex Mono',ui-monospace,Consolas,monospace}
+.disp{font-family:'Teko','Arial Narrow',sans-serif}
+.dim{fill:#8a806a}.soft{fill:#c9bfa8}.gold{fill:#e3b25a}
+.col{animation:in .5s ease both}
+.c1{animation-delay:.1s}.c2{animation-delay:.3s}.c3{animation-delay:.5s}.c4{animation-delay:.7s}
+@keyframes in{from{opacity:0;transform:translateY(8px)}}
+.bar{transform-origin:left;animation:grow .8s ease .2s both}
+@keyframes grow{from{transform:scaleX(0)}}
+@media (prefers-reduced-motion:reduce){.col,.bar{animation:none}}
+</style>
+<defs><pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#e3b25a" stroke-opacity=".05"/></pattern></defs>
+<rect width="1200" height="320" rx="10" fill="#0b0a08"/>
+<rect width="1200" height="320" rx="10" fill="url(#g)"/>
+<rect x=".5" y=".5" width="1199" height="319" rx="10" fill="none" stroke="#8a7a54" stroke-opacity=".5"/>
+
+<text class="mono dim" x="40" y="44" font-size="13" letter-spacing="2">// CAPABILITIES</text>
+<text class="mono dim" x="1160" y="44" font-size="13" letter-spacing="2" text-anchor="end">4 MODULES</text>
+<rect class="bar" x="40" y="58" width="1120" height="1" fill="#e3b25a" fill-opacity=".5"/>
+
+<g class="mono">
+  <g class="col c1" transform="translate(40 88)">
+    <text class="dim" font-size="13" letter-spacing="2">01</text>
+    <text class="disp gold" y="46" font-size="40" font-weight="500" letter-spacing="1.5">OFFENSIVE</text>
+    <g class="soft" font-size="15">
+      <rect y="82" width="6" height="6" fill="#e3b25a"/><text x="18" y="90">Pentest lab &amp; automation</text>
+      <rect y="114" width="6" height="6" fill="#e3b25a"/><text x="18" y="122">AI-assisted pentesting</text>
+      <rect y="146" width="6" height="6" fill="#e3b25a"/><text x="18" y="154">Recon &amp; OSINT</text>
+      <rect y="178" width="6" height="6" fill="#e3b25a"/><text x="18" y="186">Web app testing</text>
+    </g>
+  </g>
+  <path d="M310 96V280" stroke="#8a7a54" stroke-opacity=".3"/>
+  <g class="col c2" transform="translate(330 88)">
+    <text class="dim" font-size="13" letter-spacing="2">02</text>
+    <text class="disp gold" y="46" font-size="40" font-weight="500" letter-spacing="1.5">DEFENSIVE</text>
+    <g class="soft" font-size="15">
+      <rect y="82" width="6" height="6" fill="#e3b25a"/><text x="18" y="90">SPF · DKIM · DMARC</text>
+      <rect y="114" width="6" height="6" fill="#e3b25a"/><text x="18" y="122">Phishing awareness</text>
+      <rect y="146" width="6" height="6" fill="#e3b25a"/><text x="18" y="154">Server hardening</text>
+      <rect y="178" width="6" height="6" fill="#e3b25a"/><text x="18" y="186">Secure development</text>
+    </g>
+  </g>
+  <path d="M600 96V280" stroke="#8a7a54" stroke-opacity=".3"/>
+  <g class="col c3" transform="translate(620 88)">
+    <text class="dim" font-size="13" letter-spacing="2">03</text>
+    <text class="disp gold" y="46" font-size="40" font-weight="500" letter-spacing="1.5">BUILD</text>
+    <g class="soft" font-size="15">
+      <rect y="82" width="6" height="6" fill="#e3b25a"/><text x="18" y="90">Python · TypeScript</text>
+      <rect y="114" width="6" height="6" fill="#e3b25a"/><text x="18" y="122">C# · PowerShell</text>
+      <rect y="146" width="6" height="6" fill="#e3b25a"/><text x="18" y="154">MCP servers</text>
+      <rect y="178" width="6" height="6" fill="#e3b25a"/><text x="18" y="186">LLM agents &amp; tooling</text>
+    </g>
+  </g>
+  <path d="M890 96V280" stroke="#8a7a54" stroke-opacity=".3"/>
+  <g class="col c4" transform="translate(910 88)">
+    <text class="dim" font-size="13" letter-spacing="2">04</text>
+    <text class="disp gold" y="46" font-size="40" font-weight="500" letter-spacing="1.5">OPERATE</text>
+    <g class="soft" font-size="15">
+      <rect y="82" width="6" height="6" fill="#e3b25a"/><text x="18" y="90">Linux · nginx</text>
+      <rect y="114" width="6" height="6" fill="#e3b25a"/><text x="18" y="122">Docker · self-hosting</text>
+      <rect y="146" width="6" height="6" fill="#e3b25a"/><text x="18" y="154">Microsoft 365</text>
+      <rect y="178" width="6" height="6" fill="#e3b25a"/><text x="18" y="186">Active Directory</text>
+    </g>
+  </g>
+</g>
+</svg>
